@@ -18,7 +18,6 @@
 4. #### Q: What to do if the prompt "C++ compiler not found" appears when converting a Blueprint-only project to a C++ project?
    1. Confirm that Visual Studio is installed, and the components such as "Game Development with C++" and "Unreal Engine Installation Tools" are checked. *[UE Official Documentation](https://dev.epicgames.com/documentation/zh-cn/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine)*;
    2. Close the compilation tools before conversion, and ensure that there are no unsaved changes in the project to avoid compiler call failures caused by file locking during the conversion process.
-
 5. #### Q: Failed to convert a blueprint-only project to a C++ project?
    1. Please manually compile the project and restart the UE Editor.
 ---

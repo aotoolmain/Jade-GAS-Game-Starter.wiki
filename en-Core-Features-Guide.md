@@ -15,6 +15,9 @@ This plugin is designed to simplify the learning and application of Unreal Engin
 * **AttributeSet Management Component**
 > This component automatically attaches the AttributeSet instances it manages to the Actor (e.g., characters, NPCs, and other game objects) to which it is attached, eliminating the need for developers to manually write any C++ binding code throughout the process. This automated workflow not only avoids attachment errors that are prone to occur with manual coding but also significantly reduces the operational cost of integrating AttributeSets with game objects, forming an efficient complement to the Visual AttributeSet Generator.
 
+* **Input Mapping & Ability Management**
+> You can configure Input Mappings and Abilities in the dedicated configuration panel of PlayerController.
+
 * **Blueprint-only Project to C++ Project Conversion**
 > The plugin’s core feature—the AttributeSet Generator—is built on C++ modules, a native characteristic of AttributeSet that delivers enhanced performance and scalability for your project. For ease of use, the plugin can assist you in quickly converting your existing blueprint-only project to a C++ project (**subject to your confirmation**). Please ensure a C++ compiler (e.g., Visual Studio) is installed before conversion to unlock all features.
 
