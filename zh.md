@@ -1,8 +1,10 @@
 ﻿# Jade GAS Game Starter 文档（中文）
 
+**<font color="red">Support UE 5.7</font>**
+
 > 本插件旨在简化虚幻引擎Gameplay Ability System (GAS)的学习与应用，提供可视化工具与一键生成框架。
 
-**[主页](Home)**
+***[主页](Home)*** | ***[English Documentation](en)***
 
 ## 📚 文档目录
 *   **[核心功能指南](zh-Core-Features-Guide)** - 可视化生成器、框架生成等功能的详细说明。
@@ -11,5 +13,3 @@
 *   **[更新日志](zh-Changelog)** - 查看插件的版本历史。
 
 ---
-
-[English Documentation](en)

@@ -1,6 +1,6 @@
 ﻿### 📚 **[快速入门](zh-Getting-Started)** | **[常见问题](zh-FAQ)** | **[更新日志](zh-Changelog)**
 
-[English Documentation](en-Core-Features-Guide)
+***[主页](Home)*** | ***[English Documentation](en-Core-Features-Guide)***
 
 ---
 
@@ -20,3 +20,7 @@
 
 * **一键式GAS框架生成**
 > 通过快捷菜单或按钮，一键生成已集成GAS组件的、功能完整的 Character、PlayerController、GameMode 等核心蓝图类。
+
+---
+
+**下一页:** ***[快速入门](zh-Getting-Started)***

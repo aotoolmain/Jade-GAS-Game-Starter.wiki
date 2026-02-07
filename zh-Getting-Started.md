@@ -1,6 +1,6 @@
 ﻿### 📚 ***[核心功能指南](zh-Core-Features-Guide)*** | ***[常见问题](zh-FAQ)*** | ***[更新日志](zh-Changelog)***
 
-*[English Documentation](en-Getting-Started)*
+***[主页](Home)*** | ***[English Documentation](en-Getting-Started)***
 
 ---
 
@@ -19,4 +19,4 @@
 
 ---
 
-**下一页:** *[核心功能指南](zh-Core-Features-Guide)*
+**上一页:** ***[核心功能指南](zh-Core-Features-Guide)*** **下一页:** **[常见问题](zh-FAQ)**

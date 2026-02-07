@@ -1,8 +1,10 @@
 ﻿# Jade GAS Game Starter Documentation (English)
 
+**<font color="red">Support UE 5.7</font>**
+
 > This plugin is designed to simplify learning and applying Unreal Engine's Gameplay Ability System (GAS), providing visual tools and one-click framework generation.
 
-**[Home](Home)**
+***[Home](Home)*** | ***[中文文档](zh)***
 
 ## 📚 Contents
 *   **[Core Features Guide](en-Core-Features-Guide)** - Detailed explanation of the visual generator, framework generation, etc.
@@ -11,5 +13,3 @@
 *   **[Changelog](en-Changelog)** - View the plugin's version history.
 
 ---
-
-[中文文档](zh)
