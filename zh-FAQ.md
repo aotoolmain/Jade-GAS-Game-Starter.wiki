@@ -22,6 +22,9 @@
 4. #### Q：纯蓝图项目转换为 C++ 项目时，提示 “未找到 C++ 编译器” 该如何处理？
    1. 确认已安装 Visual Studio，且勾选了 “游戏开发与 C++”、“Unreal Engine 安装工具” 等组件。 *[UE官方文档](https://dev.epicgames.com/documentation/zh-cn/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine)*；
    2. 转换前关闭编译工具，确保项目无未保存的修改，避免转换过程中文件锁定导致的编译器调用失败。
+
+5. #### Q：纯蓝图项目转换为 C++ 项目时，转换失败？
+   1. 请手动编译项目并重启UE编辑器；
 ---
 
 **上一页:** ***[快速入门](zh-Getting-Started)*** **下一页:** ***[更新日志](zh-Changelog)***
