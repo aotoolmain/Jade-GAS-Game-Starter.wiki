@@ -4,10 +4,10 @@
 
 ## 📚 文档目录
 *   **[快速入门](zh-Getting-Started)** - 5分钟内创建第一个可运行的角色。
-*   **[核心功能指南](Core-Features-Guide)** - 可视化生成器、框架生成等功能的详细说明。
-*   **[常见问题](FAQ)** - 常见问题的解决方案。
-*   **[更新日志](Changelog)** - 查看插件的版本历史。
+*   **[核心功能指南](zh-Core-Features-Guide)** - 可视化生成器、框架生成等功能的详细说明。
+*   **[常见问题](zh-FAQ)** - 常见问题的解决方案。
+*   **[更新日志](zh-Changelog)** - 查看插件的版本历史。
 
 ---
 
-[English Documentation](./en)
+[English Documentation](en)

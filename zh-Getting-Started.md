@@ -1,4 +1,10 @@
-﻿# 快速入门
+﻿### 📚 **[核心功能指南](zh-Core-Features-Guide)** | **[常见问题](zh-FAQ)** | **[更新日志](zh-Changelog)**
+
+[English Documentation](en-Getting-Started)
+
+---
+
+# 快速入门
 
 本指南将引导您在5分钟内，使用本插件创建一个拥有基础属性（生命值）和移动能力的角色。
 
