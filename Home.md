@@ -7,11 +7,11 @@ Please select your language / 请选择您的语言:
 ---
 
 ## **[English Documentation](./en)** 🇺🇸
-Find the complete plugin documentation, tutorials and API reference in English here.
+Find the complete plugin documentation and tutorials in English here.
 
 
 ## **[中文文档](./zh)** 🇨🇳
-这里是插件的完整中文使用指南、教程和API参考。
+这里是插件的完整中文使用指南和教程。
 
 ---
 
