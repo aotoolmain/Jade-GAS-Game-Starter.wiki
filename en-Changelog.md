@@ -3,8 +3,16 @@
 ***[Home](Home)*** | ***[中文文档](zh-Changelog)***
 
 ---
+# Changelog
 
-en Changelog
+* ***V1.3.23***
+  * **Update time**: *February 7, 2026*
+  * **Compilation platform**: *Windows*
+  * **Supported platforms**: *Windows*
+  * **Supported UE Version**: *5.7*
+  * **Support UE Version**: *5.7*
+  * **Update Content**: 
+    1. *First commit*
 
 ---
 
