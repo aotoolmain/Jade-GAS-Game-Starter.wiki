@@ -4,11 +4,11 @@ Please select your language / 请选择您的语言:
 
 ---
 
-## **[English Documentation](./en)** 🇺🇸
+## **[English Documentation](./en/home)** 🇺🇸
 Find the complete plugin documentation, tutorials and API reference in English here.
 
 
-## **[中文文档](./zh)** 🇨🇳
+## **[中文文档](./zh/home)** 🇨🇳
 这里是插件的完整中文使用指南、教程和API参考。
 
 ---
